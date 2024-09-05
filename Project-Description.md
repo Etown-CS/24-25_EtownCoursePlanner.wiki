@@ -1,6 +1,7 @@
 # Welcome to the EtownCoursePlanner wiki!
 
-## Description of Project: The Etown Course Planner aims to make
+## Description of Project: 
+The Etown Course Planner aims to make
 
 ## Technologies: VSCode, Github
 
