@@ -1,5 +1,13 @@
-Welcome to the EtownCoursePlanner wiki!
+# Welcome to the EtownCoursePlanner wiki!
 
-Description:
-Technologies:
-Client: 
+## Description of Project: The Etown Course Planner aims to make
+
+## Technologies: VSCode, Github
+
+## Clients: 
+
+Professor Jessica Wang:
+Computer Science professor and advisor for students
+
+Yudeliz Sanchez:
+Senior biochemistry and molecular biology student, and lead kinesis mentor
