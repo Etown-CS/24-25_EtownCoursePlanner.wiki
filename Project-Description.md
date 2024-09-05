@@ -1,9 +1,10 @@
 # Welcome to the EtownCoursePlanner wiki!
 
 ## Description of Project: 
-The Etown Course Planner aims to make
+The Etown Course Planner description HERE
 
-## Technologies: VSCode, Github
+## Technologies: 
+VSCode, Github
 
 ## Clients: 
 
