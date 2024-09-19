@@ -24,3 +24,14 @@ Add a grad report feature that tracks and checks off progress over the years, in
 Help students who work full-time plan their classes around their job commitments.
 Make senior-year course planning easier by consolidating course information into one place, reducing the need to consult multiple documents.
 
+# User Stories 
+
+### 1) As Dr. Wang, a Computer Science professor and advisor, I want to create and save study plans for CS students so that I can provide personalized guidance and adapt to program changes.
+
+### 2) As Dr. Wang, I want a warning system for prerequisite courses so that students are aware of which courses must be taken in a specific order.
+
+### 3) As Deli, a senior biochemistry and molecular biology student and Kinesis mentor, I want to guide undecided students toward the correct courses so that they can make informed decisions about their academic paths.
+
+### 4) As Deli, I want the ability to substitute courses when needed so that students who are graduating early can adjust their schedules without conflicts.
+
+### 5) As Olivia, a senior engineering student, and Bonner mentor, I want a graduation progress report that tracks completed courses and future requirements so that I can easily see what I still need to take to graduate.
