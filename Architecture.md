@@ -12,7 +12,7 @@ Npm (Node Package Manager) will be used to help manage our libraries, dependenci
 ### Danielle Strausburger: UX/UI Master
 ### Isabel Mattivi: Data Master
 ### Melissa Patton: Tester
-### Stephanie Motz: Editor (Handles documentation for group)
+### Stephanie Motz: Editor
 
 # Deployment Plan
 ### Hosting Providers: We are using Google Cloud with an app.yaml file
