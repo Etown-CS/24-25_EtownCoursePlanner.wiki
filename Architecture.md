@@ -9,10 +9,10 @@
 Npm (Node Package Manager) will be used to help manage our libraries, dependencies, and project configurations efficiently. 
 
 # Team Contributions
-### Danielle Strausburger: UX/UI Master. Works with data encryption and web accessibility/adaptability. Has deeper background with HTML and minor login security. 
-### Isabel Mattivi: Data Master. Working more with the back-end functionalities due to API and database backgrounds. Working more with UI design of project. 
-### Melissa Patton: Tester. Works with web development and more hands-on experiences. Has experience with PHP sessions. 
-### Stephanie Motz: Editor. Working with data encryption and documentation of project. Has a deeper understanding of CSS elements. 
+### **Danielle Strausburger:** UX/UI Master, works with data encryption and web accessibility/adaptability. Has deeper background with HTML and minor login security. 
+### **Isabel Mattivi:** Data Master, is working more with the back-end functionalities due to API and database backgrounds. Working more with UI design of project. 
+### **Melissa Patton:** Tester, works with web development and more hands-on experiences. Has experience with PHP sessions. 
+### **Stephanie Motz:** Editor is working with data encryption and documentation of project. Has a deeper understanding of CSS elements. 
 
 # Deployment Plan
 ### Hosting Providers: We are using Google Cloud with an app.yaml file
