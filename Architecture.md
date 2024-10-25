@@ -2,7 +2,7 @@
 ### Languages Used: Javascript, HTML, CSS
 ### Frameworks: React (Builds interactive user interfaces, especially for single-page applications) and Node.js (for back-end services)
 ### Libraries: jQuery
-### Services:
+### Services: VSCode, Github, Google Fonts, JSON
 ### API: We will create our own API for this project, to fit the needs of our vision. 
 
 # Package/Build Manager
